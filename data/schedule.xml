@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="schedule.xsl"?>
+<schedule updated="2026-12-01">
+  <appointment date="2026-12-02"><time>10:00</time><master>Марина</master><service>Маникюр с покрытием</service><status>Подтверждена</status></appointment>
+  <appointment date="2026-12-02"><time>12:00</time><master>Кира</master><service>Комби</service><status>Ожидает</status></appointment>
+  <appointment date="2026-12-02"><time>14:00</time><master>Лея</master><service>Стрижка</service><status>Подтверждена</status></appointment>
+  <appointment date="2026-12-03"><time>16:00</time><master>Женя</master><service>Однотонное окрашивание</service><status>Ожидает</status></appointment>
+</schedule>
